@@ -1,0 +1,109 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+myenv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temp files
+*~
+*.swp
+
+# Secrets and env
+.env
+.env.*
+.env.local
+
+# LangChain / agent session histories
+.chat_history/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+*.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Other
+.idea/
+*.iml
+
+# Lock files (optional)
+pip-wheel-metadata/
+
+# Ignore compiled pip cache
+pip-log.txt
+
+# Ignore Python package caches
+__pypackages__/
+
+# Node artifacts (if any)
+node_modules/
+
+# Terraform
+*.tfstate
+
+# Coverage
+.coverage
+htmlcov/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ensure documentation or important files are tracked; but ignore large generated docs
+docs/_build/
+
+# Ignore this project's envs and secrets explicitly
+C:\\Users\\Kumar Reddy\\Desktop\\Project\\Multimodal Agentic RAG\myenv/
+
+# Patterns for Windows PowerShell history
+Microsoft.PowerShell*_
+
+# End of .gitignore
